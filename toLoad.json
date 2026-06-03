@@ -1,0 +1,9 @@
+{
+  "toLoad": {
+    "svg": {
+      "ball": "https://raw.githubusercontent.com/tggynetp/.assets/refs/heads/main/important/ball.svg",
+      "background": "https://raw.githubusercontent.com/tggynetp/.assets/refs/heads/main/important/background.svg",
+      "triangle": "https://raw.githubusercontent.com/tggynetp/.assets/refs/heads/main/important/triangle.svg"
+    }
+  }
+}
